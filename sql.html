@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SQL Concepts | My Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #0b1120;
+            color: #e5e7eb;
+            line-height: 1.7;
+        }
+
+        header {
+            background: #111c32;
+            padding: 20px 8%;
+            border-bottom: 1px solid #263752;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        nav h2 {
+            color: #60a5fa;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #60a5fa;
+        }
+
+        .hero {
+            text-align: center;
+            padding: 55px 20px;
+        }
+
+        .hero h1 {
+            font-size: 38px;
+            color: #60a5fa;
+            margin-bottom: 10px;
+        }
+
+        .hero p {
+            color: #b8c4d8;
+        }
+
+        .container {
+            width: 85%;
+            max-width: 1000px;
+            margin: auto;
+            padding-bottom: 40px;
+        }
+
+        .card {
+            background: #111c32;
+            border: 1px solid #263752;
+            border-radius: 12px;
+            padding: 25px;
+            margin-bottom: 25px;
+        }
+
+        .card h2 {
+            color: #60a5fa;
+            margin-bottom: 10px;
+        }
+
+        .card h3 {
+            color: #93c5fd;
+            margin-top: 20px;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #1e3a5f;
+            color: #93c5fd;
+            padding: 4px 12px;
+            border-radius: 20px;
+            margin-bottom: 12px;
+        }
+
+        pre {
+            background: #070d18;
+            color: #a7f3d0;
+            border: 1px solid #263752;
+            padding: 18px;
+            border-radius: 8px;
+            overflow-x: auto;
+            margin-top: 10px;
+        }
+
+        button {
+            background: #2563eb;
+            color: white;
+            padding: 9px 16px;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 22px;
+            background: #111c32;
+            color: #9ca3af;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                width: 92%;
+            }
+
+            .hero h1 {
+                font-size: 30px;
+            }
+
+            .card {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <h2>My Portfolio</h2>
+           <a href="./indexx.html" class="back-button">
+            ← Back to Portfolio
+        </a>
+
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>SQL Concepts</h1>
+        <p>
+            My Knowledge of DDL, DML and DQL
+        </p>
+    </section>
+
+    <main class="container">
+
+        <!-- DDL SECTION -->
+        <section class="card">
+            <span class="tag">DDL</span>
+            <h2>Data Definition Language</h2>
+
+            <p>
+                DDL is used to define and manage the structure
+                of database objects such as tables.
+            </p>
+
+            <p>
+                <strong>Concepts Learned:</strong>
+                CREATE, ALTER, DROP
+            </p>
+
+            <h3>Example: CREATE TABLE</h3>
+
+            <pre><code>CREATE TABLE Employees (
+    EmployeeID INT PRIMARY KEY,
+    Name VARCHAR(50),
+    Department VARCHAR(50),
+    Salary DECIMAL(10,2)
+);</code></pre>
+
+            <button onclick="copyCode(this)">Copy SQL</button>
+        </section>
+
+
+        <!-- DML SECTION -->
+        <section class="card">
+            <span class="tag">DML</span>
+            <h2>Data Manipulation Language</h2>
+
+            <p>
+                DML is used to add and modify records
+                stored in a database table.
+            </p>
+
+            <p>
+                <strong>Concepts Learned:</strong>
+                INSERT, UPDATE, DELETE
+            </p>
+
+            <h3>Example: INSERT</h3>
+
+            <pre><code>INSERT INTO Employees
+(EmployeeID, Name, Department, Salary)
+VALUES
+(101, 'Rahul', 'IT', 35000.00);</code></pre>
+
+            <button onclick="copyCode(this)">Copy SQL</button>
+
+            <h3>Example: UPDATE</h3>
+
+            <pre><code>UPDATE Employees
+SET Salary = 40000.00
+WHERE EmployeeID = 101;</code></pre>
+
+            <button onclick="copyCode(this)">Copy SQL</button>
+        </section>
+
+
+        <!-- DQL SECTION -->
+        <section class="card">
+            <span class="tag">DQL</span>
+            <h2>Data Query Language</h2>
+
+            <p>
+                DQL is used to retrieve information
+                from database tables.
+            </p>
+
+            <p>
+                <strong>Concept Learned:</strong> SELECT
+            </p>
+
+            <h3>Example: SELECT All Records</h3>
+
+            <pre><code>SELECT * FROM Employees;</code></pre>
+
+            <button onclick="copyCode(this)">Copy SQL</button>
+
+            <h3>Example: SELECT Specific Records</h3>
+
+            <pre><code>SELECT Name, Department, Salary
+FROM Employees
+WHERE Salary > 30000;</code></pre>
+
+            <button onclick="copyCode(this)">Copy SQL</button>
+        </section>
+
+
+        <!-- LEARNING SECTION -->
+        <section class="card">
+            <h2>My Learning Journey</h2>
+
+            <p>
+                I have studied the fundamentals of SQL,
+                including DDL, DML and DQL commands.
+                I am continuously improving my database
+                management and query-writing skills.
+            </p>
+
+            <p style="margin-top: 12px;">
+                <strong>Technologies:</strong>
+                SQL | MySQL | Database Fundamentals
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>© 2026 My Portfolio | SQL Concepts</p>
+    </footer>
+
+    <script>
+        async function copyCode(button) {
+            const code = button.previousElementSibling
+                .querySelector("code").innerText;
+
+            try {
+                await navigator.clipboard.writeText(code);
+                button.innerText = "Copied!";
+
+                setTimeout(() => {
+                    button.innerText = "Copy SQL";
+                }, 1500);
+            } catch (error) {
+                alert("Please copy the SQL code manually.");
+            }
+        }
+    </script>
+
+</body>
+</html>

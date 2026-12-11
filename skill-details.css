@@ -1,0 +1,164 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #050505;
+    color: white;
+    min-height: 100vh;
+}
+
+/* Main Skills Page */
+
+.skill-page {
+    width: 90%;
+    max-width: 1000px;
+    margin: 60px auto;
+    padding: 50px 30px;
+
+    background: #0b0b0b;
+
+    border: 2px solid #008cff;
+    border-radius: 20px;
+
+    box-shadow: 0 0 30px rgba(0, 140, 255, 0.25);
+
+    text-align: center;
+}
+
+/* Icon */
+
+.skill-icon {
+    font-size: 65px;
+    margin-bottom: 15px;
+}
+
+/* Heading */
+
+.skill-page h1 {
+    color: #008cff;
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+/* Description */
+
+.subtitle {
+    color: #cccccc;
+    font-size: 17px;
+    margin-bottom: 35px;
+}
+
+/* Skills */
+
+.skills-list {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    flex-wrap: wrap;
+
+    gap: 20px;
+
+    max-width: 800px;
+    margin: 0 auto;
+}
+
+/* Individual skill */
+
+.skill-item {
+    width: 220px;
+    min-height: 70px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 15px;
+
+    background: #111111;
+    color: #ffffff;
+
+    border: 2px solid #008cff;
+    border-radius: 10px;
+
+    font-size: 16px;
+    font-weight: 600;
+
+    transition: all 0.3s ease;
+}
+
+.skill-item:hover {
+    background: #008cff;
+    color: #000000;
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 0 18px rgba(0, 140, 255, 0.6);
+}
+
+/* Hover */
+
+.skill-item:hover {
+    background: #008cff;
+    color: #000000;
+
+    transform: translateY(-5px);
+
+    box-shadow: 0 0 18px rgba(0, 140, 255, 0.6);
+}
+
+/* Back Button */
+
+.back-button {
+    display: inline-block;
+
+    margin-top: 40px;
+    padding: 12px 28px;
+
+    background: #008cff;
+    color: #000000;
+
+    text-decoration: none;
+
+    border-radius: 25px;
+
+    font-weight: bold;
+
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    background: #ffffff;
+    color: #000000;
+
+    transform: translateY(-3px);
+
+    box-shadow: 0 0 15px rgba(0, 140, 255, 0.5);
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .skill-page {
+        width: 92%;
+        margin: 30px auto;
+        padding: 35px 20px;
+    }
+
+    .skill-page h1 {
+        font-size: 28px;
+    }
+
+    .subtitle {
+        font-size: 15px;
+    }
+
+    .skill-item {
+        width: 100%;
+    }
+}
